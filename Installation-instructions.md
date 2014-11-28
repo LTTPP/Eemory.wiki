@@ -1,3 +1,45 @@
 ### Install from Eclipse Marketplace within Eclipse(recommended)
+
+Open the Eclipse Marketplace from within Eclipse, and type in key word "Eemory" to find Eemory plug-in. Click install button to install following the installation wizard. This is recommended installation method.
+
 ### Install from update site URL
+
+You can also install Eemory from update site URL directly:
+
+1.  From the **Help** menu in Eclipse, select **Install New Software...** to open an **Install** dialog.
+
+    ![](images/updatesite-step-1.png)
+
+2.  Add Eemory plug-in repository:
+
+    1.  Click on the **Add...** button to open the **Add Repository** dialog.
+
+        ![](images/updatesite-step-2.png)
+
+    2.  Type Eemory in the **Name** box; In the **Location** box, type the URL for the Eemory update site: **http://dl.bintray.com/prairie/eemory-update-site**, and click **OK**.
+
+        ![](images/updatesite-step-3.png)
+
+3.  Check box "Eemory", and click on **Next >** button.
+
+    ![](images/updatesite-step-4.png)
+
+4.  Choose the option to accept the terms of the license agreement, and click **Finish**.
+
+    ![](images/updatesite-step-5.png)
+
+6.  Click **OK** to allow installation continue.
+
+    ![](images/updatesite-step-6.png)
+
+7.  Click **Restart Now** to restart Eclipse to finish the installation.
+
+    ![](images/updatesite-step-7.png)
+
 ### Install from archived update site locally
+
+If there are some problems with the online resolving of update site(hope never happens), you can download the archived update site(always a zip file) to local and install from it locally.
+
+There is no difference to the installation from update site URL except for the second step. Instead of adding a remote repository, you need to add a local archived repository, that is archived update site. Click **Archive...** on the **Add Repository** dialog and select the archived update site, type Eemory in the **Name** box as above, and click **OK**.
+
+That is it.

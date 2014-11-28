@@ -8,7 +8,7 @@ Eclipse is used as an IDE here to explain the process.
 
     Besides, [EGit](https://www.eclipse.org/egit) is a good choice to clone Git repository through UI.
 
-2.  Decompress Eclipse IDE files into project:
+2.  Decompress Eclipse IDE files into projects:
 
     `$ unzip {Eemory_Home}\com.prairie.eemory\res\eclipse-setup-files.zip -d {Eemory_Home}`
 
@@ -34,4 +34,4 @@ Maven(assume it is installed) is used as an automating build tool here. Project 
 
     And an Eclipse update site(named `com.prairie.eemory.updatesite-x.x.x-SNAPSHOT.zip`) will be generated under target folder of update site project `com.prairie.eemory.updatesite`.
 
-Alternatively, you can launch Maven build from within Eclipse by [M2Eclipse](https://www.eclipse.org/m2e) plug-in. You need to first install M2Eclipse plug-in, then right click on pom.xml under project `com.prairie.eemory.updatesite` to run as Maven build.
+Alternatively, you can launch Maven build from within Eclipse by [M2Eclipse](https://www.eclipse.org/m2e) plug-in. You need to first install M2Eclipse plug-in, then right click on Maven POM `pom.xml` file under project `com.prairie.eemory.updatesite` to run as Maven build.
