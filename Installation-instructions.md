@@ -16,11 +16,11 @@ You can also install Eemory from update site URL directly:
 
         ![](images/updatesite-step-2.png)
 
-    2.  Type Eemory in the **Name** box; In the **Location** box, type the URL for the Eemory update site: **http://dl.bintray.com/prairie/eemory-update-site**, and click **OK**.
+    2.  Type Eemory in the **Name** box, type the URL for the Eemory update site: **http://dl.bintray.com/prairie/eemory-update-site** in the **Location** box, and click **OK**.
 
         ![](images/updatesite-step-3.png)
 
-3.  Check box "Eemory", and click on **Next >** button.
+3.  Check box **Eemory**, and click on **Next >** button.
 
     ![](images/updatesite-step-4.png)
 
@@ -38,8 +38,12 @@ You can also install Eemory from update site URL directly:
 
 ### Install from archived update site locally
 
-If there are some problems with the online resolving of update site(hope never happens), you can download the archived update site(always a zip file) to local and install from it locally.
+In case there are some problems with the online resolving of update site(hope never happens), you can download the archived update site(always a zip file) to local and install from it locally.
 
-There is no difference to the installation from update site URL except for the second step. Instead of adding a remote repository, you need to add a local archived repository, that is archived update site. Click **Archive...** on the **Add Repository** dialog and select the archived update site, type Eemory in the **Name** box as above, and click **OK**.
+There is no difference to the installation from update site URL except for the second step. Instead of adding a remote repository, you need to add a local archived repository, that is archived update site.
+
+Click **Archive...** on the **Add Repository** dialog and select the archived update site(the zip file), type Eemory in the **Name** box as above, and click **OK**.
+
+The following steps are the same as above.
 
 That is it.
