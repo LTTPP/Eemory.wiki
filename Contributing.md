@@ -8,9 +8,9 @@ Eclipse is used as an IDE here to explain the process.
 
     Besides, [EGit](https://www.eclipse.org/egit) is a good choice to clone Git repository through UI.
 
-2.  Decompress Eclipse IDE files into projects:
+2.  Unpack Eclipse IDE files into projects:
 
-    Decompress **{Eemory\_Home}\com.prairie.eemory\res\eclipse-setup-files.zip** into **{Eemory\_Home}**
+    Unpack **{Eemory\_Home}\com.prairie.eemory\res\eclipse-setup-files.zip** into **{Eemory\_Home}**
 
     *Eemory_Home* is referencing the root directory of Eemory repository. Alternatively, you can generate them by third party Eclipse plug-in as you like.
 
