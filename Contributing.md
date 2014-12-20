@@ -12,7 +12,9 @@ Eclipse is used as an IDE here to explain the process.
 
     Unpack **{Eemory\_Home}\com.prairie.eemory\res\eclipse-setup-files.zip** into **{Eemory\_Home}**
 
-    *Eemory_Home* is referencing the root directory of Eemory repository. Alternatively, you can generate them by third party Eclipse plug-in as you like.
+    *Eemory_Home* is referencing the root directory of Eemory repository. Then update where needed, e.g., jar name because of thrid party lib upgradation.
+
+    Alternatively, you can generate them by third party Eclipse plug-in as you like.
 
 3.  Import projects into Eclipse workspace:
 
