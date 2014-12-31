@@ -1,14 +1,16 @@
-### Install from Eclipse Marketplace within Eclipse(recommended)
+### Install via Eclipse Marketplace within Eclipse(recommended)
 
 This is the recommended installation method.
 
 1.  Open the Eclipse Marketplace from within Eclipse:
+
     **Help > Eclipse Marketplace...**
+
 2.  Search for **Eemory**, Click **install** button, and follow the installation wizard to install.
 
-If the Eclipse you are using is older version, and does not support Eclipse Marketplace, please use following installation methods.
+If the Eclipse you are using is older version, and does not support Eclipse Marketplace, please go with following installation methods.
 
-### Install from update site URL
+### Install via update site URL
 
 You can also install Eemory from update site URL directly:
 
@@ -42,7 +44,7 @@ You can also install Eemory from update site URL directly:
 
     ![](images/updatesite-step-7.png)
 
-### Install from archived update site locally
+### Install via archived update site locally
 
 In case there are some problems with the online resolving of update site(hope never happens), you can download the archived update site(always a zip file) to local and install from it locally.
 
