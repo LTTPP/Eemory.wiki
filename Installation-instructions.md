@@ -1,6 +1,12 @@
 ### Install from Eclipse Marketplace within Eclipse(recommended)
 
-Open the Eclipse Marketplace from within Eclipse, and type in key word "Eemory" to find Eemory plug-in. Click install button to install following the installation wizard. This is recommended installation method.
+This is the recommended installation method.
+
+1.  Open the Eclipse Marketplace from within Eclipse:
+    **Help > Eclipse Marketplace...**
+2.  Search for **Eemory**, Click **install** button, and follow the installation wizard to install.
+
+If the Eclipse you are using is older version, and does not support Eclipse Marketplace, please use following installation methods.
 
 ### Install from update site URL
 
