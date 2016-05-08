@@ -24,7 +24,7 @@ You can also install Eemory via update site URL directly:
 
         ![](images/updatesite-step-2.png)
 
-    2.  Type Eemory in the **Name** box, type the URL for the Eemory update site: `http://dl.bintray.com/prairie/eemory-update-site` in the **Location** box, and click **OK**.
+    2.  Type Eemory in the **Name** box, type the URL for the Eemory update site: `http://dl.bintray.com/lttpp/eemory-update-site` in the **Location** box, and click **OK**.
 
         ![](images/updatesite-step-3.png)
 
